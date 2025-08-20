@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sayam Bhagunga - E-Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid #222;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    img, video {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 20px;
+    }
+    .placeholder {
+      background: #ddd;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #666;
+      border-radius: 10px;
+    }
+    /* About photo */
+    .about-photo {
+      float: left;
+      width: 150px;
+      height: 200px;
+      object-fit: cover;
+      margin-right: 20px;
+      border-radius: 6px;
+      border: 2px solid #333;
+    }
+    ul { list-style-type: square; margin-left: 20px; }
+
+    /* Project Cards */
+    .project {
+      background: #fff;
+      padding: 16px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .project h3 {
+      margin-top: 0;
+      color: #004080;
+    }
+    .tech {
+      margin: 8px 0 0 0;
+      font-style: italic;
+    }
+    .links {
+      margin-top: 10px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid #004080;
+      color: #004080;
+      background: #f0f6ff;
+    }
+    .links a:hover {
+      background: #e6f0ff;
+    }
+    .clear { clear: both; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sayam Bhagunga</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#video">Introduction</a>
+      <a href="#summary">Profile Summary</a>
+      <a href="#projects">Projects</a>
+      <a href="#courses">Courses & Certificates</a>
+      <a href="#skills">Skills & Strengths</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Sayam Bhagunga" class="about-photo" />
+    <p>
+      I’m <b>Sayam Bhagunga</b>, currently pursuing <b>B.Tech in Computer Science and Engineering</b>.
+      I am passionate about coding, technology, and learning new tools that improve problem-solving.
+      I have been working on projects related to <b>web development, C programming, and databases</b>,
+      and I am excited to keep building my portfolio. In the future, I aim to specialize in <b>AI/ML</b>
+      and contribute to impactful tech solutions.
+    </p>
+    <div class="clear"></div>
+  </section>
+
+  <!-- Self Introduction Video -->
+  <section id="video">
+    <h2>Self Introduction Video</h2>
+    <div class="placeholder">[Upload Your Video Here]</div>
+  </section>
+
+  <!-- Profile Summary -->
+  <section id="summary">
+    <h2>Profile Summary</h2>
+    <p>
+      I am a <b>CSE student</b> with a growing interest in coding, software development, and new technologies.
+      Currently learning <b>C, C++, and Python</b>, while also exploring <b>web development</b>.
+      I enjoy working on projects that enhance my practical knowledge and prepare me for a career in
+      <b>software engineering</b>.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <!-- Project 1 -->
+    <div class="project">
+      <h3>University Time Table Management System</h3>
+      <p>
+        This project is developed to <b>automate and optimize the scheduling of classes, faculty, and classrooms</b>.
+        Traditionally, timetable creation is handled manually, which is time-consuming and prone to conflicts such as overlapping classes, unavailable faculty, or overbooked classrooms. 
+        The system addresses these issues by providing a structured software solution that enhances accuracy, saves time, and simplifies management.
+      </p>
+      <p class="tech"><b>Technologies Used:</b> C Programming, File Handling</p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Automatic timetable generation</li>
+        <li>Faculty and classroom allocation</li>
+        <li>Student & staff access for easy viewing and updates</li>
+      </ul>
+      <p><b>Modules Included:</b></p>
+      <ul>
+        <li>Input Module – collects faculty, classrooms, courses, and time slots</li>
+        <li>Validation Module – ensures correctness and prevents clashes</li>
+        <li>Scheduling Module – assigns courses to rooms and faculty</li>
+        <li>View Module – displays timetable in readable format</li>
+        <li>Update Module – allows modifications to existing entries</li>
+        <li>File Handling Module – manages saving/loading data</li>
+        <li>Report Generation Module – prepares daily/faculty-wise schedules</li>
+        <li>Main Control Module – manages menu navigation</li>
+      </ul>
+      <div class="links">
+        <a href="PBLPPT.pptx" target="_blank" rel="noopener noreferrer">📑 View PPT</a>
+        <a href="github-or-drive-link-1" target="_blank" rel="noopener noreferrer">🔗 GitHub/Drive Link</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project">
+      <h3>Parking Management System</h3>
+      <p>
+        A C-based project designed to manage parking slots efficiently. It helps users book, track, and manage
+        parking spaces, ensuring proper utilization.
+      </p>
+      <p class="tech"><b>Technologies Used:</b> C Programming, File Handling</p>
+      <p><b>Key Features:</b></p>
+      <ul>
+        <li>Vehicle entry/exit management</li>
+        <li>Parking slot availability tracking</li>
+        <li>Billing system for parked vehicles</li>
+      </ul>
+      <div class="links">
+        <a href="SmartCampus_IoT.pptx" target="_blank" rel="noopener noreferrer">📑 View PPT</a>
+        <a href="github-or-drive-link-2" target="_blank" rel="noopener noreferrer">🔗 GitHub/Drive Link</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses and Certificates -->
+  <section id="courses">
+    <h2>Courses & Certificates</h2>
+    <ul>
+      <li>📜 Certificate of Participation in <b>Hacktholic Event</b> for showcasing problem-solving and coding skills.</li>
+      <li>🏆 Certificate of Achievement in <b>Accolade Chapter 3</b> for active participation and technical excellence.</li>
+    </ul>
+    <div class="gallery">
+      <img src="hacktholic-certificate.jpg" alt="Hacktholic Certificate" />
+      <img src="accolade-certificate.jpg" alt="Accolade Certificate" />
+    </div>
+  </section>
+
+  <!-- Skills & Strengths -->
+  <section id="skills">
+    <h2>Skills & Strengths</h2>
+    <h3>Technical Skills:</h3>
+    <ul>
+      <li><b>Programming Languages:</b> C, C++, Python</li>
+      <li><b>Core Concepts:</b> Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management</li>
+      <li><b>Development:</b> Basic Web Development (HTML, CSS, JavaScript)</li>
+      <li><b>Tools &amp; Platforms:</b> Git/GitHub, MS Office, Presentation Tools</li>
+    </ul>
+    <h3>Strengths:</h3>
+    <ul>
+      <li>Strong problem-solving and analytical thinking</li>
+      <li>Quick learner with curiosity for new technologies</li>
+      <li>Effective communication and presentation skills</li>
+      <li>Teamwork and leadership qualities, enhanced through active participation in sports like cricket and basketball</li>
+      <li>Discipline, perseverance, and adaptability in both academics and extracurriculars</li>
+    </ul>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>[Achievement 1 – Add details here]</li>
+      <li>[Achievement 2 – Add details here]</li>
+    </ul>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="gallery1.jpg" alt="Basketball Team" />
+      <img src="gallery2.jpg" alt="Hackathon Participation" />
+      <img src="gallery3.jpg" alt="Cricket Team Celebration" />
+      <img src="gallery4.jpg" alt="College Building" />
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: [your email here]</p>
+    <p>LinkedIn: [your LinkedIn link]</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Sayam Bhagunga</p>
+  </footer>
+</body>
+</html>
